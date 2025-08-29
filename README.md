@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm Safalta Khanal (Safu)
 
-<!--
-**safaltakhanal/safaltakhanal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Computer Engineering Student** | 🌍 Nepal  
+💡 **Aspiring Data Engineer & AI Enthusiast** | 🚀 MERN Stack Learner  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✨ About Me  
+- 🌱 Currently learning **AWS, MERN Stack, and Machine Learning**  
+- 💻 Passionate about **Data Engineering, DevOps, AI, and Scalable Software Design**  
+- 🚀 Exploring projects in **education, sustainability, and digital platforms**  
+- 💡 Inspired by innovation & entrepreneurship
+- 📚 I believe in **"Code. Learn. Build. Inspire."**
+
+---
+
+## 🛠 Skills  
+- **Languages**: Python, JavaScript, C/C++  
+- **Frameworks**: React, Node.js, Express, Flask  
+- **Databases**: MongoDB, MySQL  
+- **Tools & Cloud**: Git, GitHub, Docker, AWS
+
+---
+
+## 🚀 Featured Projects  
+- 🌐 [**Campus.Connect**](#) – A student community platform for collaboration, learning, and opportunities  
+- 🌊 [**BlueSphere**](#) – AI-powered platform connecting NGOs, communities & recycling companies to fight plastic pollution  
+- 🤖 [**Insurance Automation**](#) – AI-based service provider connecting customers with insurance companies  
+- 🧘 [**Spiritual Growth Platform**](#) – A toolkit for meditation, yoga, and cultural learning  
+
+---
+
+
+## 📫 Connect With Me  
+- 🌍 LinkedIn: https://www.linkedin.com/in/safalta-khanal1/
+- ✉️ Email: khanalsafalta0@gmail.com 
+- 📝 Portfolio (coming soon 🚀)  
+
+---
+⭐️ *"Every line of code is a step closer to impact."*
